@@ -1,0 +1,17 @@
+{
+  "key": null,
+  "model": "nai-diffusion-3",
+  "sampler": "k_euler",
+  "steps": 28,
+  "scale": 5.0,
+  "cfg_rescale": 0.0,
+  "noise_schedule": "karras",
+  "uc_preset": 4,
+  "quality_toggle": true,
+  "legacy_uc": false,
+  "port": 9180,
+  "save_output": true,
+  "output_dir": null,
+  "sound_enabled": false,
+  "sound_url": "/ring/ring.mp3"
+}
